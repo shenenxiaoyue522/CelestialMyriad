@@ -1,0 +1,9 @@
+{
+  "type": "celestial_myriad:seal_press",
+  "material": {
+    "item": "minecraft:sugar"
+  },
+  "result": {
+    "item": "celestial_myriad:swift_mining_extension_seal"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "type": "celestial_myriad:infusion",
+  "altarLevel": 2,
+  "ingredients": [
+    {
+      "item": "minecraft:spectral_arrow"
+    },
+    {
+      "item": "minecraft:quartz"
+    },
+    {
+      "item": "minecraft:quartz"
+    },
+    {
+      "item": "celestial_myriad:radiant_crystal_shard"
+    }
+  ],
+  "input": {
+    "item": "celestial_myriad:blank_seal"
+  },
+  "manaCost": 50,
+  "result": {
+    "item": "celestial_myriad:piercing_starlight_seal"
+  }
+}

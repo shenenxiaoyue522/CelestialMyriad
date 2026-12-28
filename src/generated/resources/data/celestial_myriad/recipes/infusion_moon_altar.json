@@ -1,0 +1,25 @@
+{
+  "type": "celestial_myriad:infusion",
+  "altarLevel": 2,
+  "ingredients": [
+    {
+      "item": "celestial_myriad:radiant_crystal_shard"
+    },
+    {
+      "item": "minecraft:gold_ingot"
+    },
+    {
+      "item": "minecraft:amethyst_shard"
+    },
+    {
+      "item": "minecraft:quartz_block"
+    }
+  ],
+  "input": {
+    "item": "celestial_core:celestial_fragment"
+  },
+  "manaCost": 50,
+  "result": {
+    "item": "celestial_myriad:moon_altar"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "A": {
+      "item": "minecraft:amethyst_shard"
+    },
+    "B": {
+      "item": "minecraft:polished_blackstone_bricks"
+    },
+    "Q": {
+      "item": "minecraft:quartz"
+    }
+  },
+  "pattern": [
+    "BBB",
+    "QAQ",
+    "BBB"
+  ],
+  "result": {
+    "count": 6,
+    "item": "celestial_myriad:warp_bricks"
+  },
+  "show_notification": true
+}

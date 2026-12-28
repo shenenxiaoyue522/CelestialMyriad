@@ -1,0 +1,25 @@
+{
+  "type": "celestial_myriad:infusion",
+  "altarLevel": 2,
+  "ingredients": [
+    {
+      "item": "minecraft:nautilus_shell"
+    },
+    {
+      "item": "minecraft:kelp"
+    },
+    {
+      "item": "minecraft:prismarine_shard"
+    },
+    {
+      "item": "minecraft:prismarine_shard"
+    }
+  ],
+  "input": {
+    "item": "celestial_myriad:blank_seal"
+  },
+  "manaCost": 50,
+  "result": {
+    "item": "celestial_myriad:tidal_surge_seal"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "type": "celestial_myriad:infusion",
+  "altarLevel": 2,
+  "ingredients": [
+    {
+      "item": "celestial_myriad:radiant_crystal_shard"
+    },
+    {
+      "item": "minecraft:stick"
+    }
+  ],
+  "input": {
+    "item": "celestial_myriad:warp_pearl"
+  },
+  "manaCost": 50,
+  "result": {
+    "item": "celestial_myriad:ender_fill_wand"
+  }
+}

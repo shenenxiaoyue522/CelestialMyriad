@@ -1,0 +1,25 @@
+{
+  "type": "celestial_myriad:infusion",
+  "altarLevel": 2,
+  "ingredients": [
+    {
+      "item": "minecraft:quartz"
+    },
+    {
+      "item": "minecraft:crying_obsidian"
+    },
+    {
+      "item": "minecraft:gold_ingot"
+    },
+    {
+      "item": "minecraft:polished_blackstone_bricks"
+    }
+  ],
+  "input": {
+    "item": "celestial_myriad:warp_pearl"
+  },
+  "manaCost": 50,
+  "result": {
+    "item": "celestial_myriad:warp_altar"
+  }
+}

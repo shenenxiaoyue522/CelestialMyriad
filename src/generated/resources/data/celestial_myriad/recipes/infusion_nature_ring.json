@@ -1,0 +1,25 @@
+{
+  "type": "celestial_myriad:infusion",
+  "altarLevel": 2,
+  "ingredients": [
+    {
+      "item": "minecraft:gold_ingot"
+    },
+    {
+      "item": "minecraft:moss_block"
+    },
+    {
+      "item": "minecraft:moss_block"
+    },
+    {
+      "item": "minecraft:spore_blossom"
+    }
+  ],
+  "input": {
+    "item": "celestial_myriad:radiant_crystal_shard"
+  },
+  "manaCost": 50,
+  "result": {
+    "item": "celestial_myriad:nature_ring"
+  }
+}

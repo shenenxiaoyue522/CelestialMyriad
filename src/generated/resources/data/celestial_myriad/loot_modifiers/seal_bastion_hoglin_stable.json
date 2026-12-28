@@ -1,0 +1,14 @@
+{
+  "type": "celestial_core:add_loot_table",
+  "conditions": [
+    {
+      "condition": "forge:loot_table_id",
+      "loot_table_id": "minecraft:chests/bastion_hoglin_stable"
+    },
+    {
+      "chance": 0.42,
+      "condition": "minecraft:random_chance"
+    }
+  ],
+  "lootTable": "celestial_myriad:chests/fan_of_flames_seal"
+}

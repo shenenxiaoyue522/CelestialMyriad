@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "celestial_myriad:item/seal/extension/swift_mining_extension_seal"
+  }
+}

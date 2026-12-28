@@ -1,0 +1,25 @@
+{
+  "type": "celestial_myriad:infusion",
+  "altarLevel": 2,
+  "ingredients": [
+    {
+      "item": "minecraft:honeycomb"
+    },
+    {
+      "item": "minecraft:moss_block"
+    },
+    {
+      "item": "minecraft:glowstone_dust"
+    },
+    {
+      "item": "minecraft:stone_bricks"
+    }
+  ],
+  "input": {
+    "item": "minecraft:heart_of_the_sea"
+  },
+  "manaCost": 50,
+  "result": {
+    "item": "celestial_myriad:leyline_altar"
+  }
+}

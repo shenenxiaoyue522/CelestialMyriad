@@ -1,0 +1,9 @@
+{
+  "type": "celestial_myriad:seal_press",
+  "material": {
+    "item": "minecraft:copper_ingot"
+  },
+  "result": {
+    "item": "celestial_myriad:momentum_extension_seal"
+  }
+}

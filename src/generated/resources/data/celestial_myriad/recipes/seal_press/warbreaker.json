@@ -1,0 +1,9 @@
+{
+  "type": "celestial_myriad:seal_press",
+  "material": {
+    "item": "minecraft:netherite_ingot"
+  },
+  "result": {
+    "item": "celestial_myriad:warbreaker_extension_seal"
+  }
+}

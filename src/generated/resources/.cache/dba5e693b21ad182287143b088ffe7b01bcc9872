@@ -1,0 +1,5 @@
+// 1.20.1	2026-11-18T20:00:20.7002291	Tags for minecraft:worldgen/biome mod id celestial_myriad
+ad41a205a2af421a343ed7b2b72e34818bf036db data/celestial_myriad/tags/worldgen/biome/generic/is_birch.json
+a18b42d48e473c1416af02fa30d2722fbc057e77 data/celestial_myriad/tags/worldgen/biome/generic/is_cherry.json
+a6c8f196eb7a0e02e4f8b5500fbd332a3c3dd5aa data/celestial_myriad/tags/worldgen/biome/generic_jungle.json
+0bf1bb3298f787b3606475e5f239d325a788e352 data/celestial_myriad/tags/worldgen/biome/generic_plains.json

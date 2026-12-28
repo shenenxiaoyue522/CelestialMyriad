@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "A": {
+      "item": "minecraft:amethyst_shard"
+    },
+    "B": {
+      "item": "minecraft:polished_blackstone"
+    },
+    "G": {
+      "item": "minecraft:gold_nugget"
+    }
+  },
+  "pattern": [
+    "BGB",
+    "BAB",
+    "BGB"
+  ],
+  "result": {
+    "count": 8,
+    "item": "celestial_myriad:byakuya_star_tile"
+  },
+  "show_notification": true
+}

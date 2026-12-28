@@ -1,0 +1,25 @@
+{
+  "type": "celestial_myriad:infusion",
+  "altarLevel": 2,
+  "ingredients": [
+    {
+      "item": "minecraft:iron_pickaxe"
+    },
+    {
+      "item": "minecraft:moss_block"
+    },
+    {
+      "item": "minecraft:amethyst_shard"
+    },
+    {
+      "item": "minecraft:moss_block"
+    }
+  ],
+  "input": {
+    "item": "celestial_myriad:blank_seal"
+  },
+  "manaCost": 50,
+  "result": {
+    "item": "celestial_myriad:leyline_drill_seal"
+  }
+}

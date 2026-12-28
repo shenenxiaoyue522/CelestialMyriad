@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "celestial_myriad:block/moon_bricks",
+    "side": "celestial_myriad:block/moon_bricks_side"
+  }
+}

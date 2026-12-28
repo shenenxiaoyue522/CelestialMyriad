@@ -1,0 +1,8 @@
+{
+  "sources": [
+    {
+      "type": "minecraft:single",
+      "resource": "celestial_myriad:effect/bark_shield"
+    }
+  ]
+}

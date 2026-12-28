@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "celestial_myriad:item/seal/firework/flame_arrow_seal"
+  }
+}

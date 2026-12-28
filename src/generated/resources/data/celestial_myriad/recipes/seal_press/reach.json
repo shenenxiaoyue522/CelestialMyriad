@@ -1,0 +1,9 @@
+{
+  "type": "celestial_myriad:seal_press",
+  "material": {
+    "item": "minecraft:amethyst_shard"
+  },
+  "result": {
+    "item": "celestial_myriad:reach_extension_seal"
+  }
+}

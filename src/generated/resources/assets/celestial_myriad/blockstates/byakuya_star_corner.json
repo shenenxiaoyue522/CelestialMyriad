@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "celestial_myriad:block/byakuya_star_corner",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "celestial_myriad:block/byakuya_star_corner"
+    },
+    "facing=south": {
+      "model": "celestial_myriad:block/byakuya_star_corner",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "celestial_myriad:block/byakuya_star_corner",
+      "y": 270
+    }
+  }
+}

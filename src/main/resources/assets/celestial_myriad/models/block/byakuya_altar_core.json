@@ -1,0 +1,15 @@
+{
+  "parent": "minecraft:block/block",
+  "loader": "forge:composite",
+  "textures": {
+    "particle": "celestial_myriad:block/byakuya_altar"
+  },
+  "children": {
+    "frame": {
+      "parent": "celestial_myriad:block/byakuya_altar_frame"
+    },
+    "crystal": {
+      "parent": "celestial_myriad:block/byakuya_altar_crystal"
+    }
+  }
+}

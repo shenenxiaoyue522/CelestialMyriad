@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "O": {
+      "item": "minecraft:crying_obsidian"
+    },
+    "P": {
+      "item": "minecraft:ender_pearl"
+    },
+    "Q": {
+      "item": "minecraft:glowstone_dust"
+    }
+  },
+  "pattern": [
+    " Q ",
+    "OPO",
+    " Q "
+  ],
+  "result": {
+    "count": 3,
+    "item": "celestial_myriad:warp_lamp"
+  },
+  "show_notification": true
+}

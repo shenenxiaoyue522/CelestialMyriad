@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "minecraft:stone_bricks"
+    },
+    "M": {
+      "item": "minecraft:moss_block"
+    }
+  },
+  "pattern": [
+    "BBB",
+    " M ",
+    "BBB"
+  ],
+  "result": {
+    "count": 2,
+    "item": "celestial_myriad:leyline_pedestal"
+  },
+  "show_notification": true
+}

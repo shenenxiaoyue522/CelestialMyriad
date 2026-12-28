@@ -1,0 +1,9 @@
+{
+  "type": "celestial_myriad:seal_press",
+  "material": {
+    "item": "minecraft:diamond"
+  },
+  "result": {
+    "item": "celestial_myriad:rockbreaker_extension_seal"
+  }
+}

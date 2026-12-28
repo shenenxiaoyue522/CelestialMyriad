@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "L": {
+      "item": "minecraft:sea_lantern"
+    },
+    "Q": {
+      "item": "minecraft:quartz"
+    }
+  },
+  "pattern": [
+    " Q ",
+    "QLQ",
+    " Q "
+  ],
+  "result": {
+    "count": 4,
+    "item": "celestial_myriad:moon_lamp"
+  },
+  "show_notification": true
+}

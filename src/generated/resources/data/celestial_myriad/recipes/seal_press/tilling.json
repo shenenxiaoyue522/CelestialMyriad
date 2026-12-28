@@ -1,0 +1,9 @@
+{
+  "type": "celestial_myriad:seal_press",
+  "material": {
+    "item": "minecraft:wheat_seeds"
+  },
+  "result": {
+    "item": "celestial_myriad:tilling_extension_seal"
+  }
+}

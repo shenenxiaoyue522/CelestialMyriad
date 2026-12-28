@@ -1,0 +1,9 @@
+{
+  "type": "celestial_myriad:seal_press",
+  "material": {
+    "item": "minecraft:lapis_lazuli"
+  },
+  "result": {
+    "item": "celestial_myriad:overcharge_extension_seal"
+  }
+}

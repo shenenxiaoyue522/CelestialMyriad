@@ -1,0 +1,25 @@
+{
+  "type": "celestial_myriad:infusion",
+  "altarLevel": 2,
+  "ingredients": [
+    {
+      "item": "minecraft:firework_rocket"
+    },
+    {
+      "item": "minecraft:feather"
+    },
+    {
+      "item": "minecraft:feather"
+    },
+    {
+      "item": "minecraft:blaze_powder"
+    }
+  ],
+  "input": {
+    "item": "celestial_myriad:blank_seal"
+  },
+  "manaCost": 50,
+  "result": {
+    "item": "celestial_myriad:sky_leap_seal"
+  }
+}

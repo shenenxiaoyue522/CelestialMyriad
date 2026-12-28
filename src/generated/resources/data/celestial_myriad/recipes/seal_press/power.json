@@ -1,0 +1,9 @@
+{
+  "type": "celestial_myriad:seal_press",
+  "material": {
+    "item": "minecraft:blaze_powder"
+  },
+  "result": {
+    "item": "celestial_myriad:power_extension_seal"
+  }
+}

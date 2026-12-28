@@ -1,0 +1,246 @@
+{
+	"parent": "minecraft:block/block",
+	"textures": {
+		"0": "celestial_myriad:block/byakuya_altar",
+		"2": "celestial_myriad:block/byakuya_altar_moon",
+		"4": "celestial_myriad:block/byakuya_ivory",
+		"7": "celestial_myriad:block/byakuya_starlight",
+		"particle": "celestial_myriad:block/byakuya_altar"
+	},
+	"elements": [
+		{
+			"name": "灯足",
+			"from": [3, 0, 3],
+			"to": [13, 2, 13],
+			"faces": {
+				"north": {"uv": [1, 14, 11, 16], "texture": "#2"},
+				"east": {"uv": [1, 14, 11, 16], "texture": "#2"},
+				"south": {"uv": [1, 14, 11, 16], "texture": "#2"},
+				"west": {"uv": [1, 14, 11, 16], "texture": "#2"},
+				"up": {"uv": [3, 3, 13, 13], "texture": "#0"},
+				"down": {"uv": [3, 3, 13, 13], "texture": "#0", "cullface": "down"}
+			}
+		},
+		{
+			"name": "灯托",
+			"from": [3, 2, 3],
+			"to": [13, 3, 13],
+			"faces": {
+				"north": {"uv": [3, 8, 13, 9], "texture": "#4"},
+				"east": {"uv": [3, 8, 13, 9], "texture": "#4"},
+				"south": {"uv": [3, 8, 13, 9], "texture": "#4"},
+				"west": {"uv": [3, 8, 13, 9], "texture": "#4"},
+				"up": {"uv": [3, 3, 13, 13], "texture": "#0"}
+			}
+		},
+		{
+			"name": "莲台",
+			"from": [5, 3, 5],
+			"to": [11, 4, 11],
+			"faces": {
+				"north": {"uv": [5, 11, 11, 12], "texture": "#4"},
+				"east": {"uv": [5, 11, 11, 12], "texture": "#4"},
+				"south": {"uv": [5, 11, 11, 12], "texture": "#4"},
+				"west": {"uv": [5, 11, 11, 12], "texture": "#4"},
+				"up": {"uv": [5, 5, 11, 11], "texture": "#0"}
+			}
+		},
+		{
+			"name": "灯芯",
+			"from": [5, 4, 5],
+			"to": [11, 10, 11],
+			"rotation": {
+				"angle": 45,
+				"axis": "y",
+				"origin": [8, 7, 8]
+			},
+			"shade": false,
+			"faces": {
+				"north": {"uv": [0, 6, 6, 12], "texture": "#7"},
+				"east": {"uv": [0, 6, 6, 12], "texture": "#7"},
+				"south": {"uv": [0, 6, 6, 12], "texture": "#7"},
+				"west": {"uv": [0, 6, 6, 12], "texture": "#7"},
+				"up": {"uv": [0, 6, 6, 12], "texture": "#7"},
+				"down": {"uv": [0, 6, 6, 12], "texture": "#7"}
+			}
+		},
+		{
+			"name": "灯柱 1",
+			"from": [3, 3, 3],
+			"to": [5, 10, 5],
+			"faces": {
+				"north": {"uv": [1, 0, 3, 7], "texture": "#4"},
+				"east": {"uv": [1, 0, 3, 7], "texture": "#4"},
+				"south": {"uv": [1, 0, 3, 7], "texture": "#4"},
+				"west": {"uv": [1, 0, 3, 7], "texture": "#4"}
+			}
+		},
+		{
+			"name": "灯柱 2",
+			"from": [3, 3, 11],
+			"to": [5, 10, 13],
+			"faces": {
+				"north": {"uv": [1, 0, 3, 7], "texture": "#4"},
+				"east": {"uv": [1, 0, 3, 7], "texture": "#4"},
+				"south": {"uv": [1, 0, 3, 7], "texture": "#4"},
+				"west": {"uv": [1, 0, 3, 7], "texture": "#4"}
+			}
+		},
+		{
+			"name": "灯柱 3",
+			"from": [11, 3, 3],
+			"to": [13, 10, 5],
+			"faces": {
+				"north": {"uv": [1, 0, 3, 7], "texture": "#4"},
+				"east": {"uv": [1, 0, 3, 7], "texture": "#4"},
+				"south": {"uv": [1, 0, 3, 7], "texture": "#4"},
+				"west": {"uv": [1, 0, 3, 7], "texture": "#4"}
+			}
+		},
+		{
+			"name": "灯柱 4",
+			"from": [11, 3, 11],
+			"to": [13, 10, 13],
+			"faces": {
+				"north": {"uv": [1, 0, 3, 7], "texture": "#4"},
+				"east": {"uv": [1, 0, 3, 7], "texture": "#4"},
+				"south": {"uv": [1, 0, 3, 7], "texture": "#4"},
+				"west": {"uv": [1, 0, 3, 7], "texture": "#4"}
+			}
+		},
+		{
+			"name": "铜扣 1",
+			"from": [3, 10, 3],
+			"to": [5, 11, 5],
+			"faces": {
+				"north": {"uv": [7, 8, 9, 9], "texture": "#4"},
+				"east": {"uv": [7, 8, 9, 9], "texture": "#4"},
+				"south": {"uv": [7, 8, 9, 9], "texture": "#4"},
+				"west": {"uv": [7, 8, 9, 9], "texture": "#4"}
+			}
+		},
+		{
+			"name": "铜扣 2",
+			"from": [3, 10, 11],
+			"to": [5, 11, 13],
+			"faces": {
+				"north": {"uv": [7, 8, 9, 9], "texture": "#4"},
+				"east": {"uv": [7, 8, 9, 9], "texture": "#4"},
+				"south": {"uv": [7, 8, 9, 9], "texture": "#4"},
+				"west": {"uv": [7, 8, 9, 9], "texture": "#4"}
+			}
+		},
+		{
+			"name": "铜扣 3",
+			"from": [11, 10, 3],
+			"to": [13, 11, 5],
+			"faces": {
+				"north": {"uv": [7, 8, 9, 9], "texture": "#4"},
+				"east": {"uv": [7, 8, 9, 9], "texture": "#4"},
+				"south": {"uv": [7, 8, 9, 9], "texture": "#4"},
+				"west": {"uv": [7, 8, 9, 9], "texture": "#4"}
+			}
+		},
+		{
+			"name": "铜扣 4",
+			"from": [11, 10, 11],
+			"to": [13, 11, 13],
+			"faces": {
+				"north": {"uv": [7, 8, 9, 9], "texture": "#4"},
+				"east": {"uv": [7, 8, 9, 9], "texture": "#4"},
+				"south": {"uv": [7, 8, 9, 9], "texture": "#4"},
+				"west": {"uv": [7, 8, 9, 9], "texture": "#4"}
+			}
+		},
+		{
+			"name": "檐边",
+			"from": [3, 11, 3],
+			"to": [13, 12, 13],
+			"faces": {
+				"north": {"uv": [3, 8, 13, 9], "texture": "#4"},
+				"east": {"uv": [3, 8, 13, 9], "texture": "#4"},
+				"south": {"uv": [3, 8, 13, 9], "texture": "#4"},
+				"west": {"uv": [3, 8, 13, 9], "texture": "#4"},
+				"up": {"uv": [3, 3, 13, 13], "texture": "#0"},
+				"down": {"uv": [3, 3, 13, 13], "texture": "#0"}
+			}
+		},
+		{
+			"name": "灯檐",
+			"from": [4, 12, 4],
+			"to": [12, 13, 12],
+			"faces": {
+				"north": {"uv": [4, 11, 12, 12], "texture": "#4"},
+				"east": {"uv": [4, 11, 12, 12], "texture": "#4"},
+				"south": {"uv": [4, 11, 12, 12], "texture": "#4"},
+				"west": {"uv": [4, 11, 12, 12], "texture": "#4"},
+				"up": {"uv": [4, 4, 12, 12], "texture": "#0"}
+			}
+		},
+		{
+			"name": "尖顶",
+			"from": [5, 13, 5],
+			"to": [11, 14, 11],
+			"faces": {
+				"north": {"uv": [0, 12, 6, 13], "texture": "#4"},
+				"east": {"uv": [0, 12, 6, 13], "texture": "#4"},
+				"south": {"uv": [0, 12, 6, 13], "texture": "#4"},
+				"west": {"uv": [0, 12, 6, 13], "texture": "#4"},
+				"up": {"uv": [5, 5, 11, 11], "texture": "#0"}
+			}
+		},
+		{
+			"name": "灯珠座",
+			"from": [6, 14, 6],
+			"to": [10, 15, 10],
+			"faces": {
+				"north": {"uv": [6, 8, 10, 9], "texture": "#4"},
+				"east": {"uv": [6, 8, 10, 9], "texture": "#4"},
+				"south": {"uv": [6, 8, 10, 9], "texture": "#4"},
+				"west": {"uv": [6, 8, 10, 9], "texture": "#4"},
+				"up": {"uv": [6, 6, 10, 10], "texture": "#0"}
+			}
+		},
+		{
+			"name": "灯珠",
+			"from": [7, 15, 7],
+			"to": [9, 16, 9],
+			"rotation": {
+				"angle": 45,
+				"axis": "y",
+				"origin": [8, 15.5, 8]
+			},
+			"shade": false,
+			"faces": {
+				"north": {"uv": [2, 7, 4, 8], "texture": "#7"},
+				"east": {"uv": [2, 7, 4, 8], "texture": "#7"},
+				"south": {"uv": [2, 7, 4, 8], "texture": "#7"},
+				"west": {"uv": [2, 7, 4, 8], "texture": "#7"},
+				"up": {"uv": [2, 7, 4, 9], "texture": "#7"}
+			}
+		}
+	],
+	"groups": [
+		{
+			"name": "灯座",
+			"origin": [8, 8, 8],
+			"scope": 0,
+			"color": 0,
+			"children": [0, 1, 2]
+		},
+		{
+			"name": "星火",
+			"origin": [8, 8, 8],
+			"scope": 0,
+			"color": 1,
+			"children": [3, 4, 5, 6, 7, 8, 9, 10, 11]
+		},
+		{
+			"name": "灯冠",
+			"origin": [8, 8, 8],
+			"scope": 0,
+			"color": 2,
+			"children": [12, 13, 14, 15, 16]
+		}
+	]
+}

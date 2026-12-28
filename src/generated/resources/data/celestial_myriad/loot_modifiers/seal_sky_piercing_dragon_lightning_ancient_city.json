@@ -1,0 +1,14 @@
+{
+  "type": "celestial_core:add_loot_table",
+  "conditions": [
+    {
+      "condition": "forge:loot_table_id",
+      "loot_table_id": "minecraft:chests/ancient_city"
+    },
+    {
+      "chance": 0.22,
+      "condition": "minecraft:random_chance"
+    }
+  ],
+  "lootTable": "celestial_myriad:chests/sky_piercing_dragon_lightning_seal"
+}

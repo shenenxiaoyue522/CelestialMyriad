@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "celestial_myriad:byakuya_star_corner"
+    }
+  ],
+  "result": {
+    "item": "celestial_myriad:byakuya_star_tile"
+  }
+}

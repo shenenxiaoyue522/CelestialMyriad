@@ -1,0 +1,19 @@
+{
+  "type": "celestial_myriad:infusion",
+  "altarLevel": 2,
+  "ingredients": [
+    {
+      "item": "celestial_core:ocean_ingot"
+    },
+    {
+      "item": "celestial_myriad:radiant_crystal_shard"
+    }
+  ],
+  "input": {
+    "item": "celestial_myriad:blank_seal"
+  },
+  "manaCost": 30,
+  "result": {
+    "item": "celestial_myriad:water_form_seal"
+  }
+}

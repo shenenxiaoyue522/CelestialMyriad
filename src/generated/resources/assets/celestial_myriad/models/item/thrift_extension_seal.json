@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "celestial_myriad:item/seal/extension/thrift_extension_seal"
+  }
+}

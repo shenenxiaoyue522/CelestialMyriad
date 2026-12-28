@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "celestial_myriad:item/seal/lightning/sky_piercing_dragon_lightning_seal"
+  }
+}

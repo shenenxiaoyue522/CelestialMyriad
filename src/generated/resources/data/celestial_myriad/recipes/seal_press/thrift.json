@@ -1,0 +1,9 @@
+{
+  "type": "celestial_myriad:seal_press",
+  "material": {
+    "item": "minecraft:rabbit_foot"
+  },
+  "result": {
+    "item": "celestial_myriad:thrift_extension_seal"
+  }
+}

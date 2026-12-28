@@ -1,0 +1,25 @@
+{
+  "type": "celestial_myriad:infusion",
+  "altarLevel": 2,
+  "ingredients": [
+    {
+      "item": "minecraft:amethyst_shard"
+    },
+    {
+      "item": "minecraft:amethyst_shard"
+    },
+    {
+      "item": "minecraft:glowstone_dust"
+    },
+    {
+      "item": "minecraft:glowstone_dust"
+    }
+  ],
+  "input": {
+    "item": "celestial_myriad:mana_potion"
+  },
+  "manaCost": 40,
+  "result": {
+    "item": "celestial_myriad:greater_mana_potion"
+  }
+}

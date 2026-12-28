@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "celestial_myriad:item/seal/lightning/lightning_strike_seal"
+  }
+}

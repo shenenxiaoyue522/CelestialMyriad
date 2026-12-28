@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "minecraft:polished_blackstone"
+    },
+    "G": {
+      "item": "minecraft:gold_nugget"
+    },
+    "L": {
+      "item": "minecraft:soul_lantern"
+    },
+    "Q": {
+      "item": "minecraft:quartz"
+    }
+  },
+  "pattern": [
+    " G ",
+    "QLQ",
+    " B "
+  ],
+  "result": {
+    "item": "celestial_myriad:byakuya_star_lamp"
+  },
+  "show_notification": true
+}

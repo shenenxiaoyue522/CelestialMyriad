@@ -1,0 +1,9 @@
+{
+  "type": "celestial_myriad:seal_press",
+  "material": {
+    "item": "minecraft:iron_ingot"
+  },
+  "result": {
+    "item": "celestial_myriad:honed_edge_extension_seal"
+  }
+}
