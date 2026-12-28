@@ -1,6 +1,5 @@
 package com.xiaoyue.celestial_myriad.content.item;
 
-import com.google.common.collect.ImmutableMultimap;
 import com.google.common.collect.LinkedHashMultimap;
 import com.google.common.collect.Multimap;
 import com.xiaoyue.celestial_invoker.invoker.config.ConfigHolderEntry;
