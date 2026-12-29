@@ -1,0 +1,23 @@
+{
+  "type": "celestial_myriad:infusion",
+  "altarLevel": 2,
+  "ingredients": [
+    {
+      "item": "celestial_myriad:radiant_crystal"
+    },
+    {
+      "item": "minecraft:gold_ingot"
+    },
+    {
+      "item": "minecraft:lapis_lazuli"
+    }
+  ],
+  "input": {
+    "item": "minecraft:leather_helmet"
+  },
+  "manaCost": 50,
+  "result": {
+    "item": "celestial_myriad:sundial_crown",
+    "nbt": "{Damage:0}"
+  }
+}

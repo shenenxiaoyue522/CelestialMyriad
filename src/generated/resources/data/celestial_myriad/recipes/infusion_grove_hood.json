@@ -1,0 +1,23 @@
+{
+  "type": "celestial_myriad:infusion",
+  "altarLevel": 2,
+  "ingredients": [
+    {
+      "item": "celestial_myriad:radiant_crystal"
+    },
+    {
+      "item": "minecraft:moss_block"
+    },
+    {
+      "item": "minecraft:spore_blossom"
+    }
+  ],
+  "input": {
+    "item": "minecraft:leather_helmet"
+  },
+  "manaCost": 50,
+  "result": {
+    "item": "celestial_myriad:grove_hood",
+    "nbt": "{Damage:0}"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "celestial_myriad:infusion",
+  "altarLevel": 2,
+  "ingredients": [
+    {
+      "item": "celestial_myriad:radiant_crystal"
+    },
+    {
+      "item": "minecraft:blaze_powder"
+    },
+    {
+      "item": "minecraft:feather"
+    }
+  ],
+  "input": {
+    "item": "minecraft:leather_helmet"
+  },
+  "manaCost": 50,
+  "result": {
+    "item": "celestial_myriad:emberwing_hat",
+    "nbt": "{Damage:0}"
+  }
+}
