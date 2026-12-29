@@ -1,6 +1,6 @@
 package com.xiaoyue.celestial_myriad.content.network;
 
-import com.xiaoyue.celestial_myriad.content.item.InfusionWand;
+import com.xiaoyue.celestial_myriad.content.item.ManaWand;
 import dev.xkmc.l2serial.network.SerialPacketBase;
 import dev.xkmc.l2serial.serialization.SerialClass;
 import net.minecraftforge.network.NetworkEvent;
@@ -22,7 +22,7 @@ public class CycleSpellPayload extends SerialPacketBase {
     public void handle(NetworkEvent.Context ctx) {
         ctx.enqueueWork(() -> {
             var player = ctx.getSender();
-            if (player != null) InfusionWand.cycle(player, up);
+            if (player != null) ManaWand.cycle(player, up);
         });
         ctx.setPacketHandled(true);
     }

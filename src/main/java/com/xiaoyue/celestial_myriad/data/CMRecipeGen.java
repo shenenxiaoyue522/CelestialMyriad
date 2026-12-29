@@ -5,6 +5,7 @@ import com.tterrag.registrate.util.DataIngredient;
 import com.tterrag.registrate.util.entry.ItemEntry;
 import com.xiaoyue.celestial_core.register.CCItems;
 import com.xiaoyue.celestial_myriad.CelestialMyriad;
+import com.xiaoyue.celestial_myriad.content.item.MageArmorItem;
 import com.xiaoyue.celestial_myriad.content.item.SpellRing;
 import com.xiaoyue.celestial_myriad.content.item.SpellSeal;
 import com.xiaoyue.celestial_myriad.content.recipe.InfusionRecipeBuilder;
@@ -28,6 +29,9 @@ public class CMRecipeGen {
         starterRecipes(pvd);
         potionRecipes(pvd);
         crystalCurios(pvd);
+        mageArmor(pvd, CMItems.SUNDIAL_CROWN, CMItems.SUNDIAL_ROBE, Items.GOLD_INGOT, Items.LAPIS_LAZULI);
+        mageArmor(pvd, CMItems.EMBERWING_HAT, CMItems.EMBERWING_ROBE, Items.BLAZE_POWDER, Items.FEATHER);
+        mageArmor(pvd, CMItems.GROVE_HOOD, CMItems.GROVE_ROBE, Items.MOSS_BLOCK, Items.SPORE_BLOSSOM);
         altarBlocks(pvd);
         mainSeals(pvd);
         for (var ext : CMSpellExtensions.values()) {
@@ -81,6 +85,17 @@ public class CMRecipeGen {
                 .ingredient(Items.BLACK_DYE).ingredient(Items.BLACK_DYE)
                 .ingredient(Items.BLACK_DYE).ingredient(Items.BLACK_DYE)::unlockedBy, Items.IRON_INGOT)
                 .save(pvd, CelestialMyriad.loc("infusion_netherite"));
+    }
+
+    private static void mageArmor(RegistrateRecipeProvider pvd, ItemEntry<MageArmorItem> hat, ItemEntry<MageArmorItem> robe, Item first, Item second) {
+        unlock(pvd, new InfusionRecipeBuilder(Items.LEATHER_HELMET, hat.asStack())
+                .altarLevel(2).manaCost(50)
+                .ingredient(CMItems.RADIANT_CRYSTAL.get()).ingredient(first).ingredient(second)::unlockedBy, CMItems.RADIANT_CRYSTAL.get())
+                .save(pvd, CelestialMyriad.loc("infusion_" + hat.getId().getPath()));
+        unlock(pvd, new InfusionRecipeBuilder(Items.LEATHER_CHESTPLATE, robe.asStack())
+                .altarLevel(2).manaCost(50)
+                .ingredient(CMItems.RADIANT_INGOT.get()).ingredient(first).ingredient(second)::unlockedBy, CMItems.RADIANT_INGOT.get())
+                .save(pvd, CelestialMyriad.loc("infusion_" + robe.getId().getPath()));
     }
 
     private static void crystalCurios(RegistrateRecipeProvider pvd) {
@@ -199,6 +214,13 @@ public class CMRecipeGen {
     }
 
     private static void starterRecipes(RegistrateRecipeProvider pvd) {
+        unlock(pvd, ShapedRecipeBuilder.shaped(RecipeCategory.MISC, CMItems.RADIANT_CRYSTAL.get())
+                .pattern("SS").pattern("SS")
+                .define('S', CMItems.RADIANT_CRYSTAL_SHARD.get())::unlockedBy, CMItems.RADIANT_CRYSTAL_SHARD.get()).save(pvd);
+        unlock(pvd, new InfusionRecipeBuilder(CMItems.RADIANT_CRYSTAL.get(), CMItems.RADIANT_INGOT.asStack())
+                .altarLevel(2).manaCost(50)
+                .ingredient(Items.IRON_INGOT).ingredient(Items.GLOWSTONE_DUST)::unlockedBy, CMItems.RADIANT_CRYSTAL.get())
+                .save(pvd, CelestialMyriad.loc("infusion_radiant_ingot"));
         unlock(pvd, ShapelessRecipeBuilder.shapeless(RecipeCategory.MISC, CMItems.WARP_PEARL.get(), 2)
                 .requires(Items.ENDER_PEARL).requires(Items.QUARTZ).requires(Items.BLAZE_POWDER)::unlockedBy, Items.ENDER_PEARL).save(pvd);
         unlock(pvd, ShapedRecipeBuilder.shaped(RecipeCategory.DECORATIONS, CMBlocks.LEYLINE_PEDESTAL.get(), 2)
@@ -219,6 +241,10 @@ public class CMRecipeGen {
                 .pattern("  A").pattern(" C ").pattern("S  ")
                 .define('A', CMItems.RADIANT_CRYSTAL_SHARD.get()).define('C', Items.COPPER_INGOT)
                 .define('S', Items.STICK)::unlockedBy, CMItems.RADIANT_CRYSTAL_SHARD.get()).save(pvd);
+        unlock(pvd, ShapedRecipeBuilder.shaped(RecipeCategory.TOOLS, CMItems.ALTAR_WAND.get())
+                .pattern("  A").pattern(" C ").pattern("S  ")
+                .define('A', Items.AMETHYST_SHARD).define('C', Items.COPPER_INGOT)
+                .define('S', Items.STICK)::unlockedBy, Items.AMETHYST_SHARD).save(pvd);
         unlock(pvd, ShapedRecipeBuilder.shaped(RecipeCategory.DECORATIONS, CMBlocks.SEAL_PRESS.get())
                 .pattern("CAC").pattern("I I").pattern("DTD")
                 .define('C', Items.COPPER_INGOT).define('A', Items.AMETHYST_SHARD)

@@ -20,8 +20,7 @@ public class WandHandPose implements IClientItemExtensions {
     }
 
     @Override
-    public boolean applyForgeHandTransform(PoseStack pose, LocalPlayer player, HumanoidArm arm, ItemStack stack,
-                                          float partial, float equip, float swing) {
+    public boolean applyForgeHandTransform(PoseStack pose, LocalPlayer player, HumanoidArm arm, ItemStack stack, float partial, float equip, float swing) {
         var hand = arm == player.getMainArm() ? InteractionHand.MAIN_HAND : InteractionHand.OFF_HAND;
         if (!player.isUsingItem() || player.getUsedItemHand() != hand) return false;
         int side = arm == HumanoidArm.RIGHT ? 1 : -1;

@@ -39,7 +39,7 @@ public class CMTooltips {
             edgeTooltip, greaterEdgeTooltip, hasteTooltip, harvestTooltip, tillTooltip);
 
     public static TooltipEntry altarBuildTooltip = TooltipEntry.define(
-            "Sneak and use a Radiant Crystal Wand on the core to build the altar.");
+            "Sneak and use an Altar Wand on the core to build the altar.");
     public static TooltipEntry manaPotionTooltip = TooltipEntry.define("Restores %s of your maximum mana.");
     public static TooltipEntry blankPressTooltip = TooltipEntry.define("Combine with a material in the Seal Press.");
     public static TooltipEntry pressMaterialTooltip = TooltipEntry.define("Place the crafting material here.");
@@ -121,7 +121,7 @@ public class CMTooltips {
             TooltipEntry.define("East · "));
 
     public static TooltipEntry warpIncompleteTooltip = TooltipEntry.define(
-            "Incomplete altar. Sneak and use a Radiant Crystal Wand on the core to finish it.");
+            "Incomplete altar. Sneak and use an Altar Wand on the core to finish it.");
     public static TooltipEntry warpTravelTooltip = TooltipEntry.define("Warp");
     public static TooltipEntry warpPearlTooltip = TooltipEntry.define("Insert a Warp Pearl");
     public static TooltipEntry warpReadyTooltip = TooltipEntry.define("This dimension · Feet XYZ");

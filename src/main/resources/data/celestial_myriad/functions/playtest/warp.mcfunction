@@ -1,5 +1,5 @@
 give @s celestial_myriad:warp_altar
-give @s celestial_myriad:infusion_wand
+give @s celestial_myriad:altar_wand
 give @s celestial_myriad:warp_pearl 8
 give @s celestial_myriad:warp_rune 9
 give @s celestial_myriad:warp_bricks 18

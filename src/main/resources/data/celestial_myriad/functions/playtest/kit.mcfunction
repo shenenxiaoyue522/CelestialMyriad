@@ -1,5 +1,6 @@
 give @s celestial_myriad:seal_press
 give @s celestial_myriad:infusion_wand
+give @s celestial_myriad:altar_wand
 give @s celestial_myriad:star_recall_seal
 give @s celestial_myriad:starlight_seal
 give @s celestial_myriad:flame_arrow_seal

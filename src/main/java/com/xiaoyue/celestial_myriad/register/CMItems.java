@@ -7,12 +7,14 @@ import net.minecraft.resources.ResourceLocation;
 import net.minecraft.tags.ItemTags;
 import net.minecraft.world.item.ArmorItem;
 import net.minecraft.world.item.Item;
+import net.minecraftforge.common.Tags;
 
 public class CMItems {
 
-    public static final ItemEntry<Item> RADIANT_CRYSTAL_SHARD;
+    public static final ItemEntry<Item> RADIANT_CRYSTAL_SHARD, RADIANT_CRYSTAL, RADIANT_INGOT;
     public static final ItemEntry<Item> WARP_PEARL;
-    public static final ItemEntry<InfusionWand> WAND;
+    public static final ItemEntry<ManaWand> WAND;
+    public static final ItemEntry<AltarWand> ALTAR_WAND;
     public static final ItemEntry<EnderFillWand> ENDER_FILL_WAND;
     public static final ItemEntry<ManaPotion> LESSER_MANA_POTION, MANA_POTION, GREATER_MANA_POTION;
     public static final ItemEntry<SpellSeal> BLANK_SEAL, DRAW_SEAL;
@@ -27,7 +29,10 @@ public class CMItems {
     public static final ItemEntry<SpellSeal> LEYLINE_DRILL_SEAL, ENTANGLING_ROOTS_SEAL, BARK_SHIELD_SEAL;
     public static final ItemEntry<SpellSeal> REACH_SEAL, FORCE_SEAL, THRIFT_SEAL, POWER_SEAL, OVERCHARGE_SEAL;
     public static final ItemEntry<SpellSeal> EDGE_SEAL, GREATER_EDGE_SEAL, HASTE_SEAL, HARVEST_SEAL, TILL_SEAL;
-    public static final ItemEntry<NephisArmorItem> NEPHIS_HAT, NEPHIS_ROBE;
+    public static final ItemEntry<MageArmorItem> NEPHIS_HAT, NEPHIS_ROBE;
+    public static final ItemEntry<MageArmorItem> SUNDIAL_CROWN, SUNDIAL_ROBE;
+    public static final ItemEntry<MageArmorItem> EMBERWING_HAT, EMBERWING_ROBE;
+    public static final ItemEntry<MageArmorItem> GROVE_HOOD, GROVE_ROBE;
     public static final ItemEntry<CrystalCurio> CRYSTAL_CHARM, CRYSTAL_RING, CRYSTAL_NECKLACE;
     public static final ItemEntry<SpellRing> TIDE_RING, ASTRAL_RING, FIREWORK_RING, LIGHTNING_RING, NATURE_RING;
 
@@ -36,11 +41,24 @@ public class CMItems {
                 .lang("Skyglow Crystal Shard")
                 .model((ctx, pvd) -> pvd.generated(ctx, pvd.modLoc("item/material/" + ctx.getName())))
                 .register();
+        RADIANT_CRYSTAL = CelestialMyriad.REGISTRATE.item("radiant_crystal", Item::new)
+                .lang("Skyglow Crystal")
+                .tag(Tags.Items.GEMS, ItemTags.create(new ResourceLocation("forge", "gems/radiant_crystal")))
+                .model((ctx, pvd) -> pvd.generated(ctx, pvd.modLoc("item/material/" + ctx.getName())))
+                .register();
+        RADIANT_INGOT = CelestialMyriad.REGISTRATE.item("radiant_ingot", Item::new)
+                .lang("Skyglow Ingot")
+                .tag(Tags.Items.INGOTS, ItemTags.create(new ResourceLocation("forge", "ingots/radiant")))
+                .model((ctx, pvd) -> pvd.generated(ctx, pvd.modLoc("item/material/" + ctx.getName())))
+                .register();
         WARP_PEARL = CelestialMyriad.REGISTRATE.item("warp_pearl", p -> new Item(p.stacksTo(16)))
                 .model((ctx, pvd) -> pvd.generated(ctx, pvd.modLoc("item/material/" + ctx.getName())))
                 .register();
-        WAND = CelestialMyriad.REGISTRATE.item("infusion_wand", p -> new InfusionWand(p.stacksTo(1)))
+        WAND = CelestialMyriad.REGISTRATE.item("infusion_wand", p -> new ManaWand(p.stacksTo(1)))
                 .lang("Radiant Crystal Wand")
+                .model((ctx, pvd) -> pvd.handheld(ctx, pvd.modLoc("item/tool/" + ctx.getName())))
+                .register();
+        ALTAR_WAND = CelestialMyriad.REGISTRATE.item("altar_wand", p -> new AltarWand(p.stacksTo(1)))
                 .model((ctx, pvd) -> pvd.handheld(ctx, pvd.modLoc("item/tool/" + ctx.getName())))
                 .register();
         ENDER_FILL_WAND = CelestialMyriad.REGISTRATE.item("ender_fill_wand", p -> new EnderFillWand(p.stacksTo(1)))
@@ -48,6 +66,12 @@ public class CMItems {
                 .register();
         NEPHIS_HAT = armor("nephis_hat", "Nephis's Witch Hat", ArmorItem.Type.HELMET);
         NEPHIS_ROBE = armor("nephis_robe", "Nephis's Robe", ArmorItem.Type.CHESTPLATE);
+        SUNDIAL_CROWN = armor("sundial_crown", "Sundial Wizard Hat", ArmorItem.Type.HELMET);
+        SUNDIAL_ROBE = armor("sundial_robe", "Sundial Robe", ArmorItem.Type.CHESTPLATE);
+        EMBERWING_HAT = armor("emberwing_hat", "Emberwing Hat", ArmorItem.Type.HELMET);
+        EMBERWING_ROBE = armor("emberwing_robe", "Emberwing Robe", ArmorItem.Type.CHESTPLATE);
+        GROVE_HOOD = armor("grove_hood", "Grove Wizard Hat", ArmorItem.Type.HELMET);
+        GROVE_ROBE = armor("grove_robe", "Grove Robe", ArmorItem.Type.CHESTPLATE);
         CRYSTAL_CHARM = curio("charm");
         CRYSTAL_RING = curio("ring");
         CRYSTAL_NECKLACE = curio("necklace");
@@ -113,8 +137,8 @@ public class CMItems {
                 .register();
     }
 
-    private static ItemEntry<NephisArmorItem> armor(String id, String lang, ArmorItem.Type type) {
-        return CelestialMyriad.REGISTRATE.item(id, p -> new NephisArmorItem(p, type)).lang(lang)
+    private static ItemEntry<MageArmorItem> armor(String id, String lang, ArmorItem.Type type) {
+        return CelestialMyriad.REGISTRATE.item(id, p -> new MageArmorItem(p, type)).lang(lang)
                 .model((ctx, pvd) -> pvd.generated(ctx, pvd.modLoc("item/armor/" + ctx.getName())))
                 .register();
     }
