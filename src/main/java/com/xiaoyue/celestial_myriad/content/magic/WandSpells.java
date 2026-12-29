@@ -2,6 +2,7 @@ package com.xiaoyue.celestial_myriad.content.magic;
 
 import com.xiaoyue.celestial_myriad.content.item.CrystalCurio;
 import com.xiaoyue.celestial_myriad.content.magic.extension.MeleeExtension;
+import com.xiaoyue.celestial_myriad.register.CMAttributes;
 import com.xiaoyue.celestial_myriad.register.CMItems;
 import com.xiaoyue.celestial_myriad.register.CMSpellExtensions;
 import com.xiaoyue.celestial_myriad.register.CMSpells;
@@ -117,19 +118,19 @@ public class WandSpells {
         }
 
         public SpellStats stats() {
+            return stats(null);
+        }
+
+        public SpellStats stats(@Nullable Player player) {
             if (spell == null) return new SpellStats(0, 0, 0, 0);
-            var stats = spell.baseStats();
+            var stats = spell.baseStats(player);
             if (first != null && first.canApply(spell)) stats = first.apply(spell, stats);
             if (second != null && second != first && second.canApply(spell)) stats = second.apply(spell, stats);
             var melee = melee();
             if (melee != null && stats.damage() > 0) stats = stats.withDamage(stats.damage() + melee.spellDamageBonus());
-            return stats;
-        }
-
-        public SpellStats stats(@Nullable Player player) {
-            var stats = stats();
-            if (player == null || spell == null || stats.damage() <= 0) return stats;
-            return stats.withDamage(CrystalCurio.spellDamage(player, spell.seal(), stats.damage()));
+            if (player == null || stats.damage() <= 0) return stats;
+            float damage = CrystalCurio.spellDamage(player, spell.seal(), stats.damage());
+            return stats.withDamage((float) (damage * (player.getAttributeValue(CMAttributes.SPELL_DAMAGE.get()) / 100)));
         }
 
         public Loadout withExtension(int socket, @Nullable SpellExtension extension) {

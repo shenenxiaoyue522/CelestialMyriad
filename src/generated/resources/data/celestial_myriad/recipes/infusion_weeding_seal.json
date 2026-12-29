@@ -1,0 +1,19 @@
+{
+  "type": "celestial_myriad:infusion",
+  "altarLevel": 1,
+  "ingredients": [
+    {
+      "item": "minecraft:wheat_seeds"
+    },
+    {
+      "item": "minecraft:dandelion"
+    }
+  ],
+  "input": {
+    "item": "celestial_myriad:blank_seal"
+  },
+  "manaCost": 30,
+  "result": {
+    "item": "celestial_myriad:weeding_seal"
+  }
+}

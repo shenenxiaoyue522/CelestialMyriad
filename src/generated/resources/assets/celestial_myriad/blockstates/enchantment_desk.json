@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "celestial_myriad:block/enchantment_desk",
+      "y": 270
+    },
+    "facing=north": {
+      "model": "celestial_myriad:block/enchantment_desk",
+      "y": 180
+    },
+    "facing=south": {
+      "model": "celestial_myriad:block/enchantment_desk"
+    },
+    "facing=west": {
+      "model": "celestial_myriad:block/enchantment_desk",
+      "y": 90
+    }
+  }
+}

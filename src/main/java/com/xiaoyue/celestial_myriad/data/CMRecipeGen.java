@@ -137,6 +137,9 @@ public class CMRecipeGen {
         mainSeal(pvd, CMItems.VORTEX_SEAL, 1, 30, Items.KELP, Items.INK_SAC);
         mainSeal(pvd, CMItems.RAIN_SEAL, 1, 30, Items.LILY_PAD, Items.HONEYCOMB);
         mainSeal(pvd, CMItems.FLARE_SEAL, 1, 30, Items.GUNPOWDER, Items.FEATHER);
+        mainSeal(pvd, CMItems.WEEDING_SEAL, 1, 30, Items.WHEAT_SEEDS, Items.DANDELION);
+        mainSeal(pvd, CMItems.TORCH_THROW_SEAL, 1, 30, Items.TORCH, Items.FEATHER);
+        mainSeal(pvd, CMItems.MINING_SEAL, 1, 30, Items.STONE_PICKAXE, Items.AMETHYST_SHARD);
 
         mainSeal(pvd, CMItems.METEOR_SEAL, 2, 50, Items.MAGMA_BLOCK, Items.OBSIDIAN, Items.BLAZE_POWDER, Items.AMETHYST_SHARD);
         mainSeal(pvd, CMItems.SKY_LEAP_SEAL, 2, 50, Items.FIREWORK_ROCKET, Items.FEATHER, Items.FEATHER, Items.BLAZE_POWDER);
@@ -237,6 +240,12 @@ public class CMRecipeGen {
         unlock(pvd, ShapedRecipeBuilder.shaped(RecipeCategory.DECORATIONS, CMBlocks.PEDESTAL.get(), 2)
                 .pattern("DDD").pattern(" C ").pattern("DDD")
                 .define('C', Items.COPPER_INGOT).define('D', Items.POLISHED_DEEPSLATE)::unlockedBy, Items.POLISHED_DEEPSLATE).save(pvd);
+        unlock(pvd, ShapedRecipeBuilder.shaped(RecipeCategory.TOOLS, CMItems.DEVOURING_JAR.get())
+                .pattern(" H ").pattern("B B").pattern("BBB")
+                .define('H', Items.HOPPER).define('B', Items.BRICK)::unlockedBy, Items.BRICK).save(pvd);
+        unlock(pvd, new InfusionRecipeBuilder(CMItems.DEVOURING_JAR.get(), CMItems.MAGIC_DEVOURING_JAR.asStack())
+                .manaCost(40).ingredient(CMItems.RADIANT_CRYSTAL.get()).ingredient(Items.AMETHYST_SHARD)::unlockedBy, CMItems.DEVOURING_JAR.get())
+                .save(pvd, CelestialMyriad.loc("infusion_magic_devouring_jar"));
         unlock(pvd, ShapedRecipeBuilder.shaped(RecipeCategory.TOOLS, CMItems.WAND.get())
                 .pattern("  A").pattern(" C ").pattern("S  ")
                 .define('A', CMItems.RADIANT_CRYSTAL_SHARD.get()).define('C', Items.COPPER_INGOT)
@@ -245,6 +254,11 @@ public class CMRecipeGen {
                 .pattern("  A").pattern(" C ").pattern("S  ")
                 .define('A', Items.AMETHYST_SHARD).define('C', Items.COPPER_INGOT)
                 .define('S', Items.STICK)::unlockedBy, Items.AMETHYST_SHARD).save(pvd);
+        unlock(pvd, ShapedRecipeBuilder.shaped(RecipeCategory.DECORATIONS, CMBlocks.ENCHANTMENT_DESK.get())
+                .pattern("LCL").pattern("GEG").pattern("DDD")
+                .define('L', Items.LAPIS_LAZULI).define('C', CMItems.RADIANT_CRYSTAL.get())
+                .define('G', Items.GOLD_INGOT).define('E', Items.ENCHANTING_TABLE)
+                .define('D', Items.POLISHED_DEEPSLATE)::unlockedBy, Items.ENCHANTING_TABLE).save(pvd);
         unlock(pvd, ShapedRecipeBuilder.shaped(RecipeCategory.DECORATIONS, CMBlocks.SEAL_PRESS.get())
                 .pattern("CAC").pattern("I I").pattern("DTD")
                 .define('C', Items.COPPER_INGOT).define('A', Items.AMETHYST_SHARD)

@@ -3,6 +3,7 @@ package com.xiaoyue.celestial_myriad.content.magic;
 import com.xiaoyue.celestial_invoker.invoker.config.ConfigHolderEntry;
 import com.xiaoyue.celestial_invoker.invoker.config.value.DoubleConfigEntry;
 import com.xiaoyue.celestial_myriad.CelestialMyriad;
+import com.xiaoyue.celestial_myriad.content.item.MageArmorItem;
 import com.xiaoyue.celestial_myriad.register.CMAttributes;
 import com.xiaoyue.celestial_myriad.register.CMItems;
 import dev.xkmc.l2library.capability.player.PlayerCapabilityHolder;
@@ -63,8 +64,13 @@ public class PlayerMana extends PlayerCapabilityTemplate<PlayerMana> {
     }
 
     public boolean spendMana(int cost) {
+        return spendMana(cost, false);
+    }
+
+    boolean spendMana(int cost, boolean spell) {
         if (!(player instanceof ServerPlayer sp) || cost <= 0 || availableMana() < cost) return false;
         mana = availableMana() - cost;
+        if (spell) mana += MageArmorItem.onSpellCast(sp, cost);
         HOLDER.network.toClientSyncAll(sp);
         return true;
     }

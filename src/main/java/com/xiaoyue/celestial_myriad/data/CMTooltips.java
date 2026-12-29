@@ -53,6 +53,19 @@ public class CMTooltips {
             manaPotionTooltip, blankPressTooltip, pressMaterialTooltip, wandEmptyTooltip, altarBuildTooltip,
             selectedSpellTooltip, selectedChannelTooltip, noManaTooltip);
 
+    public static TooltipEntry sourceGearTooltip = TooltipEntry.define("Place enchanted gear here.");
+    public static TooltipEntry targetGearTooltip = TooltipEntry.define("Place the gear that will receive the enchantments here.");
+    public static TooltipEntry previewGearTooltip = TooltipEntry.define("Transfer preview");
+    public static TooltipEntry transferTooltip = TooltipEntry.define("Transfer");
+    public static TooltipEntry transferCostTooltip = TooltipEntry.define("Cost: %s levels");
+    public static TooltipEntry noTransferTooltip = TooltipEntry.define("No valid enchants");
+    public static TooltipEntry takeGearTooltip = TooltipEntry.define("Collect result");
+
+    @SubscribeTooltip(id = "enchantment_desk")
+    public static TooltipHolder enchantmentDeskTooltips = TooltipHolder.define(
+            sourceGearTooltip, targetGearTooltip, previewGearTooltip, transferTooltip, transferCostTooltip,
+            noTransferTooltip, takeGearTooltip);
+
     public static TooltipEntry fillBlockTooltip = TooltipEntry.define(
             "Hold a single-block building material in your off hand.");
     public static TooltipEntry fillStartTooltip = TooltipEntry.define(

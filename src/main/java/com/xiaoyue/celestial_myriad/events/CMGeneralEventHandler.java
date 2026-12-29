@@ -1,6 +1,7 @@
 package com.xiaoyue.celestial_myriad.events;
 
 import com.xiaoyue.celestial_myriad.content.block.moon.MoonBlessing;
+import com.xiaoyue.celestial_myriad.content.item.DevouringJar;
 import com.xiaoyue.celestial_myriad.content.magic.SpellTaskManager;
 import com.xiaoyue.celestial_myriad.content.magic.spell.nature.BarkShieldSpell;
 import com.xiaoyue.celestial_myriad.content.magic.spell.tide.WaterClone;
@@ -15,8 +16,10 @@ import net.minecraftforge.event.TagsUpdatedEvent;
 import net.minecraftforge.event.TickEvent;
 import net.minecraftforge.event.entity.living.LivingAttackEvent;
 import net.minecraftforge.event.entity.living.LivingDamageEvent;
+import net.minecraftforge.event.entity.player.EntityItemPickupEvent;
 import net.minecraftforge.event.entity.player.PlayerEvent;
 import net.minecraftforge.event.level.LevelEvent;
+import net.minecraftforge.eventbus.api.Event;
 import net.minecraftforge.eventbus.api.EventPriority;
 import net.minecraftforge.eventbus.api.SubscribeEvent;
 import net.minecraftforge.fml.common.Mod;
@@ -83,6 +86,12 @@ public class CMGeneralEventHandler {
     @SubscribeEvent
     public static void unload(LevelEvent.Unload event) {
         if (event.getLevel() instanceof ServerLevel level) SpellTaskManager.unload(level);
+    }
+
+    @SubscribeEvent(priority = EventPriority.LOWEST)
+    public static void onPickup(EntityItemPickupEvent event) {
+        if (event.getResult() == Event.Result.DEFAULT && event.getEntity() instanceof ServerPlayer player
+                && DevouringJar.devour(player, event.getItem())) event.setCanceled(true);
     }
 
     @SubscribeEvent(priority = EventPriority.LOWEST)

@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "B": {
+      "item": "minecraft:brick"
+    },
+    "H": {
+      "item": "minecraft:hopper"
+    }
+  },
+  "pattern": [
+    " H ",
+    "B B",
+    "BBB"
+  ],
+  "result": {
+    "item": "celestial_myriad:devouring_jar"
+  },
+  "show_notification": true
+}

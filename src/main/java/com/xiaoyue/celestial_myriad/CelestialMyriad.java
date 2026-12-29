@@ -72,6 +72,7 @@ public class CelestialMyriad {
     public static void modifyAttributes(EntityAttributeModificationEvent event) {
         event.add(EntityType.PLAYER, CMAttributes.MAX_MANA.get());
         event.add(EntityType.PLAYER, CMAttributes.MANA_REGEN.get());
+        event.add(EntityType.PLAYER, CMAttributes.SPELL_DAMAGE.get());
         var clone = CMObjects.WATER_CLONE.get();
         for (var attr : ForgeRegistries.ATTRIBUTES) {
             if (event.has(EntityType.PLAYER, attr) && !event.has(clone, attr)) event.add(clone, attr);

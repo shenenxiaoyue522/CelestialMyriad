@@ -5,6 +5,7 @@ import com.xiaoyue.celestial_invoker.invoker.config.value.DoubleConfigEntry;
 import com.xiaoyue.celestial_invoker.invoker.config.value.IntConfigEntry;
 import com.xiaoyue.celestial_invoker.invoker.tooltip.TooltipEntry;
 import com.xiaoyue.celestial_invoker.invoker.tooltip.TooltipHolder;
+import com.xiaoyue.celestial_myriad.content.item.MageArmorItem;
 import com.xiaoyue.celestial_myriad.data.CMTooltips;
 import net.minecraft.network.chat.Component;
 import net.minecraft.server.level.ServerLevel;
@@ -14,6 +15,7 @@ import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 import net.minecraftforge.fml.config.ModConfig;
+import org.jetbrains.annotations.Nullable;
 
 import java.util.List;
 import java.util.function.Supplier;
@@ -60,7 +62,13 @@ public abstract class CMSpell {
     }
 
     public final SpellStats baseStats() {
-        return new SpellStats(mana.get(), range == null ? 0 : range.get(), damage == null ? 0 : damage.floatValue(), speed == null ? 0 : speed.get());
+        return baseStats(null);
+    }
+
+    final SpellStats baseStats(@Nullable Player player) {
+        int ticks = player == null ? cooldown.get() : MageArmorItem.cooldownTicks(player, cooldown.get());
+        return new SpellStats(mana.get(), range == null ? 0 : range.get(), damage == null ? 0 : damage.floatValue(),
+                speed == null ? 0 : speed.get(), false, false, ticks);
     }
 
     public final int rangeBonus() {
@@ -80,7 +88,7 @@ public abstract class CMSpell {
     }
 
     public void startCooldown(Player player) {
-        player.getCooldowns().addCooldown(seal(), cooldown.get());
+        player.getCooldowns().addCooldown(seal(), MageArmorItem.cooldownTicks(player, cooldown.get()));
     }
 
     public Component title() {
@@ -98,7 +106,7 @@ public abstract class CMSpell {
     }
 
     protected final void appendCooldownAndRange(List<Component> lines, SpellStats stats) {
-        lines.add(stat(CMTooltips.cooldownTooltip, cooldown.get() / 20.0, 0xC4B5FD));
+        lines.add(stat(CMTooltips.cooldownTooltip, stats.cooldown() / 20.0, 0xC4B5FD));
         if (range != null) lines.add(stat(CMTooltips.rangeTooltip, stats.range(), 0x9CE4DE));
     }
 
@@ -131,8 +139,8 @@ public abstract class CMSpell {
             player.displayClientMessage(tooltip.get(1).get(stats.range()), true);
             return false;
         }
-        PlayerMana.get(player).spendMana(stats.mana());
-        if (channelInterval() == 0) startCooldown(player);
+        PlayerMana.get(player).spendMana(stats.mana(), true);
+        if (channelInterval() == 0) player.getCooldowns().addCooldown(seal(), stats.cooldown());
         if (player.getTicksUsingItem() == 0) {
             level.playSound(null, player.blockPosition(), SoundEvents.AMETHYST_BLOCK_CHIME, SoundSource.PLAYERS, 0.9F, 1.15F);
         }

@@ -1,0 +1,19 @@
+{
+  "type": "celestial_myriad:infusion",
+  "altarLevel": 1,
+  "ingredients": [
+    {
+      "item": "celestial_myriad:radiant_crystal"
+    },
+    {
+      "item": "minecraft:amethyst_shard"
+    }
+  ],
+  "input": {
+    "item": "celestial_myriad:devouring_jar"
+  },
+  "manaCost": 40,
+  "result": {
+    "item": "celestial_myriad:magic_devouring_jar"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "celestial_myriad:radiant_crystal"
+    },
+    "D": {
+      "item": "minecraft:polished_deepslate"
+    },
+    "E": {
+      "item": "minecraft:enchanting_table"
+    },
+    "G": {
+      "item": "minecraft:gold_ingot"
+    },
+    "L": {
+      "item": "minecraft:lapis_lazuli"
+    }
+  },
+  "pattern": [
+    "LCL",
+    "GEG",
+    "DDD"
+  ],
+  "result": {
+    "item": "celestial_myriad:enchantment_desk"
+  },
+  "show_notification": true
+}

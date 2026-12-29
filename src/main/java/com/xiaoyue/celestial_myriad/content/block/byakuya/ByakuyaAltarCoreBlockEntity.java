@@ -1,6 +1,7 @@
 package com.xiaoyue.celestial_myriad.content.block.byakuya;
 
 import com.xiaoyue.celestial_invoker.content.client.helper.SimpleParticleHelper;
+import com.xiaoyue.celestial_myriad.content.item.DevouringJar;
 import com.xiaoyue.celestial_myriad.content.magic.PlayerMana;
 import com.xiaoyue.celestial_myriad.content.recipe.InfusionRecipe;
 import com.xiaoyue.celestial_myriad.data.CMTooltips;
@@ -156,6 +157,7 @@ public class ByakuyaAltarCoreBlockEntity extends BaseBlockEntity implements Base
                 continue;
             }
             craftResult = recipe.getResultItem(level.registryAccess());
+            DevouringJar.copyMarks(center, craftResult);
             craftTotal = recipe.ingredients.size() * TICKS_PER_MATERIAL;
             craftStartTick = level.getGameTime();
             for (var pedestal : matched) {

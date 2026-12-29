@@ -9,6 +9,7 @@ import com.xiaoyue.celestial_myriad.content.block.moon.MoonAltarBlock;
 import com.xiaoyue.celestial_myriad.content.block.moon.MoonAltarBlockEntity;
 import com.xiaoyue.celestial_myriad.content.block.warp.WarpAltarBlock;
 import com.xiaoyue.celestial_myriad.content.block.warp.WarpAltarBlockEntity;
+import com.xiaoyue.celestial_myriad.content.block.workstation.EnchantmentDeskBlock;
 import com.xiaoyue.celestial_myriad.content.block.workstation.SealPressBlock;
 import com.xiaoyue.celestial_myriad.content.block.workstation.WandDeskBlock;
 import com.xiaoyue.celestial_myriad.content.client.renderer.block.*;
@@ -44,6 +45,7 @@ public class CMBlocks {
     public static final BlockEntry<ByakuyaStarPillarBlock> STAR_PILLAR;
     public static final BlockEntry<WandDeskBlock> WAND_DESK;
     public static final BlockEntry<SealPressBlock> SEAL_PRESS;
+    public static final BlockEntry<EnchantmentDeskBlock> ENCHANTMENT_DESK;
     public static final BlockEntry<DropExperienceBlock> RADIANT_CRYSTAL_ORE;
     public static final BlockEntityEntry<ByakuyaAltarPedestalBlockEntity> BE_PEDESTAL;
     public static final BlockEntityEntry<ByakuyaAltarPedestalBlockEntity> BE_LEYLINE_PEDESTAL;
@@ -77,6 +79,17 @@ public class CMBlocks {
         SEAL_PRESS = CelestialMyriad.REGISTRATE.block("seal_press", SealPressBlock::new)
                 .initialProperties(() -> Blocks.POLISHED_DEEPSLATE)
                 .properties(BlockBehaviour.Properties::noOcclusion)
+                .tag(BlockTags.MINEABLE_WITH_PICKAXE)
+                .blockstate((ctx, pvd) -> pvd.horizontalBlock(ctx.get(),
+                        pvd.models().getExistingFile(pvd.modLoc("block/" + ctx.getName())), 0))
+                .defaultLoot()
+                .simpleItem()
+                .register();
+
+        ENCHANTMENT_DESK = CelestialMyriad.REGISTRATE.block("enchantment_desk", EnchantmentDeskBlock::new)
+                .initialProperties(() -> Blocks.POLISHED_DEEPSLATE)
+                .properties(p -> p.noOcclusion().lightLevel(state -> 6))
+                .lang("Enchantment Manipulation Table")
                 .tag(BlockTags.MINEABLE_WITH_PICKAXE)
                 .blockstate((ctx, pvd) -> pvd.horizontalBlock(ctx.get(),
                         pvd.models().getExistingFile(pvd.modLoc("block/" + ctx.getName())), 0))

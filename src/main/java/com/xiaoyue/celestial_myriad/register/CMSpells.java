@@ -10,6 +10,8 @@ import com.xiaoyue.celestial_myriad.content.magic.spell.lightning.*;
 import com.xiaoyue.celestial_myriad.content.magic.spell.nature.BarkShieldSpell;
 import com.xiaoyue.celestial_myriad.content.magic.spell.nature.EntanglingRootsSpell;
 import com.xiaoyue.celestial_myriad.content.magic.spell.nature.LeylineDrillSpell;
+import com.xiaoyue.celestial_myriad.content.magic.spell.nature.MiningSpell;
+import com.xiaoyue.celestial_myriad.content.magic.spell.nature.WeedingSpell;
 import com.xiaoyue.celestial_myriad.content.magic.spell.tide.HealingRainSpell;
 import com.xiaoyue.celestial_myriad.content.magic.spell.tide.TidalSurgeSpell;
 import com.xiaoyue.celestial_myriad.content.magic.spell.tide.WaterFormSpell;
@@ -45,6 +47,7 @@ public class CMSpells {
     public static final CMSpell FIRE_BLOOM = register(new FireworkBloomSpell(), "fire_bloom");
     public static final CMSpell DAWN_SPEAR = register(new SpearOfDawnSpell(), "dawn_spear");
     public static final CMSpell FLAME_STORM = register(new FlameStormSpell());
+    public static final CMSpell TORCH_THROW = register(new TorchThrowSpell());
 
     public static final CMSpell LIGHTNING_STRIKE = register(new LightningStrikeSpell());
     public static final CMSpell SCATTER_LIGHTNING = register(new ScatteredLightningStrikesSpell(), "scatter_lightning");
@@ -56,6 +59,8 @@ public class CMSpells {
     public static final CMSpell LEYLINE_DRILL = register(new LeylineDrillSpell());
     public static final CMSpell ENTANGLING_ROOTS = register(new EntanglingRootsSpell());
     public static final CMSpell BARK_SHIELD = register(new BarkShieldSpell());
+    public static final CMSpell WEEDING = register(new WeedingSpell());
+    public static final CMSpell MINING = register(new MiningSpell());
 
     private static CMSpell register(CMSpell spell, String oldId) {
         LEGACY.put(oldId, spell);

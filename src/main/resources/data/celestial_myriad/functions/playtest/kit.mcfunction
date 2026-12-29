@@ -20,6 +20,9 @@ function celestial_myriad:playtest/firework
 function celestial_myriad:playtest/lightning
 function celestial_myriad:playtest/storm_stars
 give @s celestial_myriad:leyline_drill_seal
+give @s celestial_myriad:weeding_seal
+give @s celestial_myriad:torch_throw_seal
+give @s celestial_myriad:mining_seal
 give @s celestial_myriad:blank_seal 12
 give @s minecraft:copper_ingot 4
 give @s minecraft:amethyst_shard 10
